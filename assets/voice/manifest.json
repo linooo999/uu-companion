@@ -1,0 +1,31 @@
+{
+  "kind": "local_synthetic_demo_voice",
+  "zh": "macOS Meijia, light pitch +8%",
+  "en": "macOS Flo, light pitch +10%",
+  "clips": {
+    "你好呀，我是悠悠。慢慢说，我在认真听。": "/uu-companion/assets/voice/d93eaab54882c31b.m4a",
+    "Hi, I’m UU. Take your time. I’m listening.": "/uu-companion/assets/voice/17301c76a40957af.m4a",
+    "你好，我是 UU。今天想随便聊聊，还是想让我安静陪一会儿？": "/uu-companion/assets/voice/4fc0374d7a9dcb91.m4a",
+    "听起来这件事让你有些疲惫。我可以先听你说，也可以一起想一个小步骤。你更希望哪一种？": "/uu-companion/assets/voice/9ac506f38c3eb720.m4a",
+    "慢慢来。可以先从最困扰你的那一小部分说起。": "/uu-companion/assets/voice/fb3108d68fe15909.m4a",
+    "好，我先听你说。今天最想告诉我的一件事是什么？": "/uu-companion/assets/voice/af525a20d62151b8.m4a",
+    "不用客气，我们按你的节奏来。": "/uu-companion/assets/voice/f050bfdb2780b3e3.m4a",
+    "晚安，好好休息。想说话时再来找我。": "/uu-companion/assets/voice/67b488e85e6f3ad6.m4a",
+    "目前只能确认你描述的要求，不能确认对方身份。先暂停操作，从原订票 App 自行寻找官方联系方式；你最想核实哪一点？": "/uu-companion/assets/voice/dacbcd70b72d84b9.m4a",
+    "先挑一件你现在能控制的小事。可以用一句话告诉我，你希望接下来发生什么吗？": "/uu-companion/assets/voice/758177adc126a5b2.m4a",
+    "我在听。这是本地演示，我还不能自由理解所有问题。你可以聊聊心情、说“帮我想一步”，或问航班理赔怎么核实。": "/uu-companion/assets/voice/b74fe5d2e7eba345.m4a",
+    "Hi, I’m UU. Would you like to talk about your day, or have a quiet moment together?": "/uu-companion/assets/voice/1252a2b2327ac88b.m4a",
+    "That sounds tiring. I can listen, or help you find one small next step. Which would feel better?": "/uu-companion/assets/voice/bdc7448e4071688a.m4a",
+    "Take your time. Start with the small part that is bothering you most.": "/uu-companion/assets/voice/7bbe0a1bd4658e6a.m4a",
+    "I’m here to listen. What is one thing you’d like to tell me about today?": "/uu-companion/assets/voice/be34c1ca9835dd86.m4a",
+    "You’re welcome. We can go at your pace.": "/uu-companion/assets/voice/ccbd9814525f7df1.m4a",
+    "Good night. Rest well. I’ll be here when you want to talk.": "/uu-companion/assets/voice/7b2e4cf921ab9bf5.m4a",
+    "I can only use what you describe; the caller’s identity is unverified. Pause and find the official contact in your original booking app. Which part would you like to check?": "/uu-companion/assets/voice/bae133415780465e.m4a",
+    "Let’s start with one thing you can control. In one sentence, what would you like to happen next?": "/uu-companion/assets/voice/e6add93c6db06355.m4a",
+    "I’m listening. This local demo has a limited set of replies. Try telling me how you feel, asking for one small step, or checking a flight compensation call.": "/uu-companion/assets/voice/16379e83032e457a.m4a",
+    "你想让 UU 先暂停，还是寻找官方核实渠道？也可以点击选项。": "/uu-companion/assets/voice/b5b8085a807b20eb.m4a",
+    "我听到你的建议了。航班信息不能证明身份；请确认建议后再执行。": "/uu-companion/assets/voice/11c184177c6e785f.m4a",
+    "Do you mean pause, or find an official channel? You can also use the choices.": "/uu-companion/assets/voice/0575ffa7ad25778c.m4a",
+    "Flight details are clues, not proof. Please confirm the suggested action before we continue.": "/uu-companion/assets/voice/e1296cc67338e593.m4a"
+  }
+}

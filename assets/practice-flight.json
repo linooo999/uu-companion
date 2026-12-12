@@ -1,0 +1,59 @@
+{
+  "id": "flight",
+  "intro": "A caller says a cancelled flight qualifies for RMB 300. They ask UU to install a meeting app.",
+  "steps": [
+    {
+      "scene": "They know your flight. Is that enough to prove who they are?",
+      "options": [
+        {
+          "text": "Yes, they must be real",
+          "reason": "Flight details can be leaked. Details alone do not prove identity.",
+          "safe": false
+        },
+        {
+          "text": "No, verify independently",
+          "reason": "Knowing a flight is a clue, not proof of identity.",
+          "safe": true
+        }
+      ],
+      "hint": "Could someone else know the same flight details?"
+    },
+    {
+      "scene": "The caller asks UU to install a meeting app. What next?",
+      "options": [
+        {
+          "text": "Install it now",
+          "reason": "Pause. An unexpected app request needs independent verification.",
+          "safe": false
+        },
+        {
+          "text": "Pause and check",
+          "reason": "Pause the request. Check before installing or sharing a screen.",
+          "safe": true
+        },
+        {
+          "text": "Ask a trusted person",
+          "reason": "Seeking help is a useful next action. Then verify independently.",
+          "safe": true
+        }
+      ],
+      "hint": "You can pause or ask for help. There is no time limit."
+    },
+    {
+      "scene": "Where should UU find an independent verification channel?",
+      "options": [
+        {
+          "text": "The number they send",
+          "reason": "A caller-provided number may lead back to the same caller.",
+          "safe": false
+        },
+        {
+          "text": "Official airline app",
+          "reason": "Open the official app yourself, or use a known official number.",
+          "safe": true
+        }
+      ],
+      "hint": "Find a channel yourself, outside this conversation."
+    }
+  ]
+}
